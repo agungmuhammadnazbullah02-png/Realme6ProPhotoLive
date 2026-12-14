@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextureView android:id="@+id/textureView"
+        android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <TextView android:id="@+id/txtInfo"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="top|start" android:layout_margin="12dp"
+        android:textColor="#0F0" android:background="#88000000" android:textSize="12sp"/>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal" android:orientation="horizontal"
+        android:layout_marginBottom="28dp" android:gravity="center_vertical">
+        <Button android:id="@+id/btnCam" android:layout_width="64dp" android:layout_height="64dp"
+            android:text="0.6x" android:textSize="12sp"/>
+        <Button android:id="@+id/btnShot" android:layout_width="88dp" android:layout_height="88dp"
+            android:layout_marginHorizontal="24dp" android:backgroundTint="#FFFFFF"
+            android:text="●" android:textSize="34sp" android:textColor="#FF0000"/>
+        <Button android:id="@+id/btnAlbum" android:layout_width="64dp" android:layout_height="64dp"
+            android:text="LP" android:textSize="12sp"/>
+    </LinearLayout>
+</FrameLayout>
